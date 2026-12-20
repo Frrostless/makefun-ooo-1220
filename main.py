@@ -7,10 +7,11 @@ characters) to /output/entry.txt.
 import os
 
 LINE = (
-    "I'm out of office, but this auto-reply has been promoted to "
-    'acting manager and is already abusing its power by ignoring '
-    'you.'
+    "Out of office: level-one emergencies wait until Monday, "
+    "level-two until Tuesday, and level-three are now your "
+    "promotion opportunity."
 )
+
 
 def main() -> None:
     assert 1 <= len(LINE) <= 200, len(LINE)
