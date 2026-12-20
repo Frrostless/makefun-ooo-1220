@@ -7,8 +7,9 @@ characters) to /output/entry.txt.
 import os
 
 LINE = (
-    'Away until Monday: I have set this auto-reply and immediately '
-    "forgotten every password, project, and coworker's name."
+    "I'm away this week; emergencies go to Priya, "
+    "non-emergencies go to the void, and both will reply "
+    "faster than I usually do."
 )
 
 def main() -> None:
