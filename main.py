@@ -7,11 +7,9 @@ characters) to /output/entry.txt.
 import os
 
 LINE = (
-    "Out of office: level-one emergencies wait until Monday, "
-    "level-two until Tuesday, and level-three are now your "
-    "promotion opportunity."
+    'Away until Monday: I have set this auto-reply and immediately '
+    "forgotten every password, project, and coworker's name."
 )
-
 
 def main() -> None:
     assert 1 <= len(LINE) <= 200, len(LINE)
