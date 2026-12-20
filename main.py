@@ -12,6 +12,7 @@ LINE = (
     "coworker's name."
 )
 
+
 def main() -> None:
     assert 1 <= len(LINE) <= 200, len(LINE)
     os.makedirs("/output", exist_ok=True)
