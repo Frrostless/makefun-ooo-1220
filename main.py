@@ -7,9 +7,9 @@ characters) to /output/entry.txt for the comedy judge.
 import os
 
 LINE = (
-    "I'm out of office, but this auto-reply has been promoted "
-    "to acting manager and is already abusing its power by "
-    "ignoring you."
+    "Out of office: level-one emergencies wait until Monday, "
+    "level-two until Tuesday, and level-three are now your "
+    "promotion opportunity."
 )
 
 
