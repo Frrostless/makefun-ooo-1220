@@ -7,8 +7,9 @@ characters) to /output/entry.txt for the comedy judge.
 import os
 
 LINE = (
-    "I'm on a beach until Monday with no signal, one coconut, "
-    "and absolutely no idea what a spreadsheet is anymore."
+    "I'm out of office, but this auto-reply has been promoted "
+    "to acting manager and is already abusing its power by "
+    "ignoring you."
 )
 
 
